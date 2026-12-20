@@ -8,7 +8,7 @@ document.querySelectorAll('.filter-btn').forEach(function (btn) {
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     document.querySelectorAll('#project-grid .card').forEach(function (card) {
-      card.hidden = !(filter === 'all' || card.dataset.category === filter);
+      card.hidden = !(filter === 'all' || card.dataset.category.split(' ').indexOf(filter) !== -1);
     });
   });
 });

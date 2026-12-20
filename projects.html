@@ -55,17 +55,26 @@
     </div>
   </section>
 
-  <!-- To add a project: copy one <article> block. data-category is research | simulation | graphics | techart.
+  <!-- To add a project: copy one <article> block. data-category is research | xr | simulation | graphics | techart (space-separated for more than one).
        Video thumbnail: https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg linked to https://www.youtube.com/watch?v=VIDEO_ID -->
   <section style="padding-top: 16px; padding-bottom: 96px">
     <div class="grid-3" id="project-grid">
-      <article class="card" data-category="research">
-        <div class="card-media"><div class="art" aria-hidden="true"><svg viewBox="0 0 300 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M30 40 L95 22 L95 118 L30 100 Z"/><rect x="110" y="18" width="80" height="100" rx="3"/><path d="M270 40 L205 22 L205 118 L270 100 Z"/><circle cx="150" cy="134" r="9"/><path d="M138 150 Q150 140 162 150"/></svg></div></div>
+      <article class="card" data-category="research xr">
+        <div class="card-media"><img src="assets/site/img/cavern-setup.jpg" alt="Cavern in use at EVL: three passive-stereo monitors around a desk showing a molecule in 3D, with a depth camera below the center screen" loading="lazy"></div>
         <div class="card-body">
-          <span class="card-cat">RESEARCH</span>
-          <h3>Head-tracked stereo display wall</h3>
-          <p>Three passive-stereo 3D displays driven as one view with off-axis projection, head-coupled parallax and gesture input, for medical volumes, point clouds and molecules.</p>
-          <div class="tags"><span>Unity</span><span>Stereo</span><span>Head tracking</span></div>
+          <span class="card-cat">RESEARCH · DIV 2027 POSTER</span>
+          <h3>Cavern: desk-scale immersive workspace</h3>
+          <p>Three passive-stereo 3D monitors around the user, LiDAR head tracking and off-axis projection turn an ordinary desk into a window onto one shared 3D scene. Keyboard, mouse and text entry stay fully usable, with optional hand tracking for gestures and a 3D cursor. Full paper in preparation for ACM UIST 2027.</p>
+          <div class="tags"><span>Unity</span><span>Stereo 3D</span><span>Head tracking</span><span>Hybrid 2D/3D</span></div>
+        </div>
+      </article>
+      <article class="card" data-category="research">
+        <div class="card-media"><img src="assets/site/img/crossfold.jpg" alt="Crossfold interface: run-by-time heatmaps above a volume-rendered lung ensemble, with aggregation controls and preview volumes" loading="lazy"></div>
+        <div class="card-body">
+          <span class="card-cat">RESEARCH · IN PREP, IEEE VIS 2027</span>
+          <h3>Crossfold: aggregation order in volume ensembles</h3>
+          <p>Interactive visualization of time-varying volume ensembles (5D data) that shows how the order of aggregating over runs and over time changes what an analyst sees. Built in Unity and as a modular WebGL web app.</p>
+          <div class="tags"><span>Ensemble vis</span><span>Volume rendering</span><span>Unity</span><span>WebGL</span></div>
         </div>
       </article>
       <article class="card" data-category="research">
