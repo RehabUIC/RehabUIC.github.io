@@ -241,3 +241,7 @@ section { padding: 56px 0; }
 .hero-photo .icon-btn svg { width: 17px; height: 17px; }
 .hero-photo .icon-btn { background: var(--surface); border: 1px solid #263342; color: var(--accent); }
 .hero-photo .icon-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+/* Posters and work in preparation */
+.sub-title { font-size: 20px; margin: 40px 0 16px; }
+.pub-compact { padding: 16px 22px; }
