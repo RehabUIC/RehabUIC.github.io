@@ -4,243 +4,214 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Rehab Uddin Shawon</title>
-  <meta name="description" content="Projects by Rehab Uddin Shawon: immersive and stereoscopic visualization, multi-agent AI research and real-time 3D simulation.">
+  <meta name="description" content="Projects by Rehab Uddin Shawon: immersive visualization research, multi-agent AI research, and real-time simulation and graphics in Unity.">
   <meta property="og:title" content="Projects | Rehab Uddin Shawon">
-  <meta property="og:description" content="Immersive and stereoscopic visualization for scientific data. PhD student, UIC Electronic Visualization Laboratory.">
+  <meta property="og:description" content="Visualization and AI research, and nine years of real-time simulation and graphics work.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rehabuic.github.io/">
-  <meta property="og:image" content="https://rehabuic.github.io/images/profile.jpg">
+  <meta property="og:url" content="https://rehabuic.github.io/projects.html">
+  <meta property="og:image" content="https://rehabuic.github.io/assets/site/img/cavern-setup.jpg">
   <link rel="icon" href="images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site/academic.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="nav" aria-label="Main">
-    <a class="brand" href="./">Rehab Uddin Shawon</a>
-    <div class="nav-links">
+<header class="topnav">
+  <div class="wrap">
+    <a class="home" href="./">Rehab Uddin Shawon</a>
+    <nav aria-label="Main">
       <a href="./#research">Research</a>
-      <a class="active" href="projects.html" aria-current="page">Projects</a>
       <a href="./#publications">Publications</a>
+      <a href="projects.html" aria-current="page">Projects</a>
       <a href="./#experience">Experience</a>
-      <a class="btn-small" href="files/Rehab_Uddin_Shawon_CV.pdf">CV</a>
-    </div>
-  </nav>
+      <a href="files/Rehab_Uddin_Shawon_CV.pdf">CV</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-<div class="container">
+<main class="wrap">
 
-  <section class="page-head">
-    <div class="page-head-row">
-      <div class="page-head-text">
-        <div class="eyebrow">Projects</div>
-        <h1>Visualization research, simulation and real-time graphics</h1>
-        <p>Current visualization research at EVL, earlier AI research, and nine years of real-time 3D systems built from scratch. Click a video thumbnail to watch it run.</p>
+  <div class="intro" style="display:block">
+    <h1>Projects</h1>
+    <p>My current visualization research at the Electronic Visualization Laboratory, earlier research in multi-agent AI, and selected simulation and graphics systems from nine years of game development in Unity. Most entries link to a video.</p>
+  </div>
+
+  <section aria-labelledby="research">
+    <h2 id="research">Research</h2>
+
+    <div class="entry">
+      <div class="thumb"><img src="assets/site/img/cavern-setup.jpg" alt="Cavern: A Multi-Display Immersive Workspace for Hybrid 2D/3D Visualization" loading="lazy"></div>
+      <div>
+        <span class="title">Cavern: A Multi-Display Immersive Workspace for Hybrid 2D/3D Visualization</span>
+        <p class="status">Poster, DIV 2027. Full paper in preparation.</p>
+        <p class="desc">A desk-scale immersive workspace with three passive-stereo monitors, head tracking and off-axis projection. Users keep their keyboard and mouse, and can switch stereo, head tracking, hand input and 2D or 3D views independently.</p>
       </div>
-      <a class="page-head-photo" href="./" aria-label="Rehab Uddin Shawon, back to homepage">
-        <img src="images/profile.jpg" alt="Rehab Uddin Shawon" width="180" height="180">
-      </a>
     </div>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
-      <button type="button" class="filter-btn" data-filter="xr" aria-pressed="false">XR &amp; VR</button>
-      <button type="button" class="filter-btn" data-filter="simulation" aria-pressed="false">Simulation</button>
-      <button type="button" class="filter-btn" data-filter="graphics" aria-pressed="false">Graphics</button>
-      <button type="button" class="filter-btn" data-filter="techart" aria-pressed="false">Tech art &amp; teaching</button>
+
+    <div class="entry">
+      <div class="thumb"><img src="assets/site/img/crossfold.jpg" alt="Crossfold: Interactive Visualization of Aggregation Order in Time-Varying Volume Ensembles" loading="lazy"></div>
+      <div>
+        <span class="title">Crossfold: Interactive Visualization of Aggregation Order in Time-Varying Volume Ensembles</span>
+        <p class="status">In preparation.</p>
+        <p class="desc">An interactive tool that shows how the order of aggregating over runs and over time changes what an analyst sees in a volume ensemble. Built in Unity and as a WebGL web application.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://youtu.be/Aj9Vq0TJB-c" aria-label="Watch Priority-Aware Grid Sensing for Heterogeneous Multi-Robot Coordination on YouTube"><img src="https://i.ytimg.com/vi/Aj9Vq0TJB-c/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://youtu.be/Aj9Vq0TJB-c">Priority-Aware Grid Sensing for Heterogeneous Multi-Robot Coordination</a>
+        <p class="status">IEEE ICTAI 2026.</p>
+        <p class="desc">A grid sensor that encodes task priority, so that one shared policy coordinates up to ten robot and task types and generalizes to unseen tasks.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://youtu.be/ftekz85sQnY" aria-label="Watch Heterogeneous Robots Cooperation via Multi-Agent Reinforcement Learning on YouTube"><img src="https://i.ytimg.com/vi/ftekz85sQnY/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://youtu.be/ftekz85sQnY">Heterogeneous Robots Cooperation via Multi-Agent Reinforcement Learning</a>
+        <p class="status">IJMERR 2026.</p>
+        <p class="desc">Signed Type Encoding and curriculum learning allow one shared policy to control robots of different types across individual, sequential and collaborative tasks.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=61fW2_I2ce0" aria-label="Watch PEIM: Explainable Reinforcement Learning for Multi-Agent Systems on YouTube"><img src="assets/site/img/peim-teaser.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=61fW2_I2ce0">PEIM: Explainable Reinforcement Learning for Multi-Agent Systems</a>
+        <p class="status">IEEE ICTAI 2025.</p>
+        <p class="desc">A model-agnostic method that explains the decisions of multi-agent agents in StarCraft II, revealing tactics such as grouping, focus fire and fleeing.</p>
+      </div>
     </div>
   </section>
 
-  <!-- To add a project: copy one <article> block. data-category is research | xr | simulation | graphics | techart (space-separated for more than one).
-       Video thumbnail: https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg linked to https://www.youtube.com/watch?v=VIDEO_ID -->
-  <section style="padding-top: 16px; padding-bottom: 96px">
-    <div class="grid-3" id="project-grid">
-      <article class="card" data-category="research xr">
-        <div class="card-media"><img src="assets/site/img/cavern-setup.jpg" alt="Cavern in use at EVL: three passive-stereo monitors around a desk showing a molecule in 3D, with a depth camera below the center screen" loading="lazy"></div>
-        <div class="card-body">
-          <span class="card-cat">RESEARCH · DIV 2027 POSTER</span>
-          <h3>Cavern: desk-scale immersive workspace</h3>
-          <p>Three passive-stereo 3D monitors around the user, LiDAR head tracking and off-axis projection turn an ordinary desk into a window onto one shared 3D scene. Keyboard, mouse and text entry stay fully usable, with optional hand tracking for gestures and a 3D cursor. Full paper in preparation.</p>
-          <div class="tags"><span>Unity</span><span>Stereo 3D</span><span>Head tracking</span><span>Hybrid 2D/3D</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="research">
-        <div class="card-media"><img src="assets/site/img/crossfold.jpg" alt="Crossfold interface: run-by-time heatmaps above a volume-rendered lung ensemble, with aggregation controls and preview volumes" loading="lazy"></div>
-        <div class="card-body">
-          <span class="card-cat">RESEARCH · IN PREPARATION</span>
-          <h3>Crossfold: aggregation order in volume ensembles</h3>
-          <p>Interactive visualization of time-varying volume ensembles (5D data) that shows how the order of aggregating over runs and over time changes what an analyst sees. Built in Unity and as a modular WebGL web app.</p>
-          <div class="tags"><span>Ensemble vis</span><span>Volume rendering</span><span>Unity</span><span>WebGL</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="research">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=61fW2_I2ce0" aria-label="Watch PEIM: explainable MARL on YouTube"><img src="assets/site/img/peim-teaser.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">RESEARCH</span>
-          <h3>PEIM: explainable MARL</h3>
-          <p>Real-time, model-agnostic explanations of agent decisions that reveal human-like tactics such as grouping, focus fire and fleeing in StarCraft II. IEEE ICTAI 2025.</p>
-          <div class="tags"><span>XAI</span><span>MARL</span><span>Visual analytics</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="research">
-        <div class="card-media"><a class="video-thumb" href="https://youtu.be/Aj9Vq0TJB-c" aria-label="Watch the scaling robot teams video on YouTube"><img src="https://i.ytimg.com/vi/Aj9Vq0TJB-c/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">RESEARCH</span>
-          <h3>Scaling to ten robot types</h3>
-          <p>A priority-aware grid sensor lets one shared policy coordinate up to ten robot types and generalize to unseen tasks. Presented at IEEE ICTAI 2026.</p>
-          <div class="tags"><span>MARL</span><span>Grid sensing</span><span>Scalability</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="research">
-        <div class="card-media"><a class="video-thumb" href="https://youtu.be/ftekz85sQnY" aria-label="Watch Heterogeneous robot teams on YouTube"><img src="https://i.ytimg.com/vi/ftekz85sQnY/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">RESEARCH</span>
-          <h3>Heterogeneous robot teams</h3>
-          <p>Signed Type Encoding lets one shared policy learn robot-specific roles, and curriculum learning transfers it to sequential and collaborative tasks. IJMERR 2026.</p>
-          <div class="tags"><span>MARL</span><span>PPO</span><span>ML-Agents</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="xr">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=n3YDZ4Vsa8s" aria-label="Watch the VR projects video on YouTube"><img src="https://i.ytimg.com/vi/n3YDZ4Vsa8s/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">XR &amp; VR</span>
-          <h3>VR interaction projects</h3>
-          <p>Virtual reality projects exploring immersive interaction mechanics, real-time simulation and user experience design.</p>
-          <div class="tags"><span>VR</span><span>Unity</span><span>Interaction design</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="simulation">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=Zuhsfl86QSM" aria-label="Watch Roll Sort: procedural soft bodies on YouTube"><img src="https://i.ytimg.com/vi/Zuhsfl86QSM/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">SIMULATION</span>
-          <h3>Roll Sort: procedural soft bodies</h3>
-          <p>Every roll is generated in code: mesh, skeleton and a tunable joint network, with distance-based skin weights. No pre-authored animation.</p>
-          <div class="tags"><span>Soft-body</span><span>Skinning</span><span>Procedural mesh</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="simulation">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=qjZHQ0h8Rh0" aria-label="Watch Wrap N Peel: cloth to mesh on YouTube"><img src="https://i.ytimg.com/vi/qjZHQ0h8Rh0/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">SIMULATION</span>
-          <h3>Wrap N Peel: cloth to mesh</h3>
-          <p>Cloth simulation baked into a conforming mesh, real-time normal-map smoothing and mask-based cutting and peeling on mobile.</p>
-          <div class="tags"><span>Cloth</span><span>Normal maps</span><span>Shaders</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="simulation">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=TOQAaXmzrKc" aria-label="Watch Offroad Rally: assisted driving on YouTube"><img src="https://i.ytimg.com/vi/TOQAaXmzrKc/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">SIMULATION</span>
-          <h3>Offroad Rally: assisted driving</h3>
-          <p>Custom vehicle physics with manual, AI and blended assisted driving that corrects without taking away player agency.</p>
-          <div class="tags"><span>Vehicle physics</span><span>Game AI</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="simulation">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/shorts/jO8R8d8Kj0Y" aria-label="Watch Motorcycle physics R&amp;D on YouTube"><img src="https://i.ytimg.com/vi/jO8R8d8Kj0Y/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">SIMULATION</span>
-          <h3>Motorcycle physics R&amp;D</h3>
-          <p>Simplified bike dynamics with suspension that keeps the physical detail and the feel of maneuvering. About 970 reactions on LinkedIn.</p>
-          <div class="tags"><span>Vehicle dynamics</span><span>Unity</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="simulation">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=QtBxe4LHEVc" aria-label="Watch the custom-coded vehicle physics for Unity on YouTube"><img src="https://i.ytimg.com/vi/QtBxe4LHEVc/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">SIMULATION</span>
-          <h3>Raycast spring wheel system</h3>
-          <p>Custom wheels that sense ground distance and apply levitation forces, with no Wheel Collider or spring joints.</p>
-          <div class="tags"><span>Raycasting</span><span>Vehicle physics</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="graphics">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=FY0sdRscDPk" aria-label="Watch Airbrush Snapback: paint on 3D on YouTube"><img src="https://i.ytimg.com/vi/FY0sdRscDPk/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">GRAPHICS</span>
-          <h3>Airbrush Snapback: paint on 3D</h3>
-          <p>Raycast-to-UV painting with spray flow, hue variation and stencil masks applied through a custom shader.</p>
-          <div class="tags"><span>Texture painting</span><span>HLSL</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="graphics">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=zUmArY4JGmY" aria-label="Watch Fruitful Plucking: living trees on YouTube"><img src="https://i.ytimg.com/vi/zUmArY4JGmY/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">GRAPHICS</span>
-          <h3>Fruitful Plucking: living trees</h3>
-          <p>Rig-inspired hierarchical physics: tension travels through procedurally generated branches and releases on pluck.</p>
-          <div class="tags"><span>Custom physics</span><span>Procedural geometry</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="graphics">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=jR_pZIr0MaM" aria-label="Watch Procedural roads &amp; cities on YouTube"><img src="https://i.ytimg.com/vi/jR_pZIr0MaM/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">GRAPHICS</span>
-          <h3>Procedural roads &amp; cities</h3>
-          <p>Modular generation of roads, bridges and full city layouts for game levels.</p>
-          <div class="tags"><span>PCG</span><span>Level generation</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="graphics">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=pli9YaiDLIs" aria-label="Watch the runtime mesh grinding demo on YouTube"><img src="https://i.ytimg.com/vi/pli9YaiDLIs/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">GRAPHICS</span>
-          <h3>Runtime mesh grinding</h3>
-          <p>Cuts and grinds high-poly meshes at runtime while holding 60 fps, with particle feedback.</p>
-          <div class="tags"><span>Mesh processing</span><span>Optimization</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="techart">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=Y7vZQMYXPQg" aria-label="Watch the animation reel on YouTube"><img src="https://i.ytimg.com/vi/Y7vZQMYXPQg/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">TECH ART &amp; TEACHING</span>
-          <h3>Animation work</h3>
-          <p>Character animation, rigging and motion design across real-time and offline pipelines.</p>
-          <div class="tags"><span>Animation</span><span>Rigging</span><span>Maya</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="techart">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/watch?v=2TX47PXH4Aw" aria-label="Watch the custom facial rig demo on YouTube"><img src="https://i.ytimg.com/vi/2TX47PXH4Aw/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">TECH ART &amp; TEACHING</span>
-          <h3>Custom facial rig (Maya)</h3>
-          <p>Bones plus blend shapes driven by a minimal set of animator-friendly controls.</p>
-          <div class="tags"><span>Rigging</span><span>Animation</span></div>
-        </div>
-      </article>
-      <article class="card" data-category="techart">
-        <div class="card-media"><a class="video-thumb" href="https://www.youtube.com/playlist?list=PLqL8i5iThr4HFBNLxn0ypEeAWl1JjrRiC" aria-label="Watch the Bengali 3D modeling tutorial series on YouTube"><img src="https://i.ytimg.com/vi/DppMx_TF4Dg/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M5 3 L19 11 L5 19 Z" fill="#5EEAD4"/></svg></span></a></div>
-        <div class="card-body">
-          <span class="card-cat">TECH ART &amp; TEACHING</span>
-          <h3>3D modeling tutorials in Bengali</h3>
-          <p>A Maya tutorial series made to fill a gap in quality Bengali-language learning material.</p>
-          <div class="tags"><span>Teaching</span><span>Maya</span></div>
-        </div>
-      </article>
+  <section aria-labelledby="virtual-reality">
+    <h2 id="virtual-reality">Virtual Reality</h2>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=n3YDZ4Vsa8s" aria-label="Watch VR Interaction Projects on YouTube"><img src="https://i.ytimg.com/vi/n3YDZ4Vsa8s/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=n3YDZ4Vsa8s">VR Interaction Projects</a>
+        <p class="desc">Virtual reality prototypes exploring interaction techniques and real-time simulation.</p>
+      </div>
     </div>
   </section>
 
-</div>
+  <section aria-labelledby="simulation-physics">
+    <h2 id="simulation-physics">Simulation and Physics</h2>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=Zuhsfl86QSM" aria-label="Watch Procedural Soft Bodies (Roll Sort) on YouTube"><img src="https://i.ytimg.com/vi/Zuhsfl86QSM/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=Zuhsfl86QSM">Procedural Soft Bodies (Roll Sort)</a>
+        <p class="desc">Each soft body is generated in code: mesh, skeleton and a tunable joint network with distance-based skin weights, without pre-authored animation.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=qjZHQ0h8Rh0" aria-label="Watch Cloth Baking, Cutting and Peeling (Wrap N Peel) on YouTube"><img src="https://i.ytimg.com/vi/qjZHQ0h8Rh0/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=qjZHQ0h8Rh0">Cloth Baking, Cutting and Peeling (Wrap N Peel)</a>
+        <p class="desc">Cloth simulation baked into a conforming mesh, with real-time normal-map smoothing and mask-based cutting and peeling on mobile devices.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=TOQAaXmzrKc" aria-label="Watch Assisted Driving (Offroad Rally) on YouTube"><img src="https://i.ytimg.com/vi/TOQAaXmzrKc/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=TOQAaXmzrKc">Assisted Driving (Offroad Rally)</a>
+        <p class="desc">Custom vehicle physics with manual, AI and blended assisted driving, which corrects the player without removing control.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/shorts/jO8R8d8Kj0Y" aria-label="Watch Motorcycle Physics on YouTube"><img src="https://i.ytimg.com/vi/jO8R8d8Kj0Y/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/shorts/jO8R8d8Kj0Y">Motorcycle Physics</a>
+        <p class="desc">Simplified motorcycle dynamics with suspension that preserve physical detail and the feel of maneuvering.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=QtBxe4LHEVc" aria-label="Watch Raycast Spring Wheel System on YouTube"><img src="https://i.ytimg.com/vi/QtBxe4LHEVc/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=QtBxe4LHEVc">Raycast Spring Wheel System</a>
+        <p class="desc">Custom wheels that measure ground distance by raycasting and apply suspension forces, without Unity&#x27;s Wheel Collider or spring joints.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="graphics">
+    <h2 id="graphics">Graphics</h2>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=FY0sdRscDPk" aria-label="Watch Painting on 3D Surfaces (Airbrush Snapback) on YouTube"><img src="https://i.ytimg.com/vi/FY0sdRscDPk/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=FY0sdRscDPk">Painting on 3D Surfaces (Airbrush Snapback)</a>
+        <p class="desc">Raycast-to-UV painting with spray flow, hue variation and stencil masks, applied through a custom shader.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=zUmArY4JGmY" aria-label="Watch Hierarchical Tree Physics (Fruitful Plucking) on YouTube"><img src="https://i.ytimg.com/vi/zUmArY4JGmY/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=zUmArY4JGmY">Hierarchical Tree Physics (Fruitful Plucking)</a>
+        <p class="desc">Procedurally generated branches with rig-inspired hierarchical physics, in which tension travels through the tree and releases when fruit is picked.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=jR_pZIr0MaM" aria-label="Watch Procedural Roads and Cities on YouTube"><img src="https://i.ytimg.com/vi/jR_pZIr0MaM/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=jR_pZIr0MaM">Procedural Roads and Cities</a>
+        <p class="desc">Modular generation of roads, bridges and city layouts for game levels.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=pli9YaiDLIs" aria-label="Watch Runtime Mesh Grinding on YouTube"><img src="https://i.ytimg.com/vi/pli9YaiDLIs/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=pli9YaiDLIs">Runtime Mesh Grinding</a>
+        <p class="desc">Real-time cutting and grinding of high-polygon meshes at 60 frames per second, with particle feedback.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="animation-teaching">
+    <h2 id="animation-teaching">Animation and Teaching</h2>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=Y7vZQMYXPQg" aria-label="Watch Animation Reel on YouTube"><img src="https://i.ytimg.com/vi/Y7vZQMYXPQg/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=Y7vZQMYXPQg">Animation Reel</a>
+        <p class="desc">Character animation, rigging and motion design for real-time and offline pipelines.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/watch?v=2TX47PXH4Aw" aria-label="Watch Facial Rig in Maya on YouTube"><img src="https://i.ytimg.com/vi/2TX47PXH4Aw/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/watch?v=2TX47PXH4Aw">Facial Rig in Maya</a>
+        <p class="desc">A facial rig combining bones and blend shapes, driven by a small set of animator-friendly controls.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="thumb"><a href="https://www.youtube.com/playlist?list=PLqL8i5iThr4HFBNLxn0ypEeAWl1JjrRiC" aria-label="Watch 3D Modeling Tutorials in Bengali on YouTube"><img src="https://i.ytimg.com/vi/DppMx_TF4Dg/hqdefault.jpg" alt="" loading="lazy"><span class="play">video</span></a></div>
+      <div>
+        <a class="title" href="https://www.youtube.com/playlist?list=PLqL8i5iThr4HFBNLxn0ypEeAWl1JjrRiC">3D Modeling Tutorials in Bengali</a>
+        <p class="desc">A Maya tutorial series created to provide quality learning material in Bengali.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<footer class="site-footer" id="contact">
-  <div class="footer-inner">
-    <div>
-      <h2>Let's build something immersive.</h2>
-      <p>Seeking Summer 2027 research internships in scientific and immersive visualization, XR and graphics.</p>
-    </div>
-    <div class="btn-row">
-      <a class="btn btn-primary" href="mailto:rshaw610@uic.edu">rshaw610@uic.edu</a>
-      <a class="btn" href="https://www.linkedin.com/in/rushawon/">LinkedIn</a>
-    </div>
-  </div>
-  <div class="copyright">© 2026 Rehab Uddin Shawon</div>
+<footer>
+  <div class="wrap">Last updated December 2026.</div>
 </footer>
 
-<script src="assets/site/main.js"></script>
 </body>
 </html>
