@@ -118,3 +118,6 @@ footer { border-top: 1px solid var(--rule); margin-top: 40px; padding: 22px 0 40
 /* Figures shown whole, at their own shape (no cropping) */
 .entry .thumb.natural img, .entry .thumb.natural a { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; }
 .entry .thumb.natural a img { height: auto; }
+.cv li + li { border-top: 1px dashed var(--rule); }
+.cv li { padding: 10px 0; }
+.cv .desc-line { margin-top: 3px; }
