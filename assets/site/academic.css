@@ -104,3 +104,13 @@ footer { border-top: 1px solid var(--rule); margin-top: 40px; padding: 22px 0 40
   .news li { grid-template-columns: 1fr; gap: 0; }
   .topnav nav { gap: 6px 16px; }
 }
+
+/* Education and experience */
+.cv { list-style: none; margin: 0; padding: 0; }
+.cv li { padding: 7px 0; }
+.cv .row { display: flex; justify-content: space-between; gap: 24px; }
+.cv .role-t { font-weight: 600; }
+.cv .when { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cv .org { color: var(--muted); }
+.cv-note { margin: 14px 0 0; color: var(--muted); }
+@media (max-width: 640px) { .cv .row { flex-direction: column; gap: 0; } }
